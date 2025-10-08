@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Sandya Azzahra!</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #fff5f7;
+            color: #333;
+            overflow-x: hidden;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffb6c1' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header Styles */
+        header {
+            text-align: center;
+            padding: 60px 0 40px;
+            position: relative;
+            background: linear-gradient(135deg, #ffd1dc, #ffb6c1);
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.2' fill-rule='evenodd'%3E%3Cpath d='M0 40L40 0H20L0 20M40 40V20L20 40'/%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            color: #d94f70;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .birthday-girl {
+            font-size: 2rem;
+            color: #ff4d79;
+            margin-bottom: 30px;
+            position: relative;
+            font-weight: 600;
+        }
+
+        .ribbon {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 150px;
+            background-color: #ff4d79;
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+            z-index: 10;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .ribbon::after {
+            content: "";
+            position: absolute;
+            bottom: -20px;
+            left: 0;
+            width: 100%;
+            height: 20px;
+            background-color: #d94f70;
+            clip-path: polygon(0 0, 50% 100%, 100% 0);
+        }
+
+        .birthday-icon {
+            font-size: 4rem;
+            margin: 20px 0;
+            color: #ff4d79;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        /* Messages Section */
+        .messages-section {
+            background-color: white;
+            padding: 40px;
+            border-radius: 20px;
+            margin: 40px 0;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .messages-section::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 10px;
+            background: linear-gradient(to right, #ffb6c1, #ff4d79, #ffb6c1);
+            border-radius: 20px 20px 0 0;
+        }
+
+        .messages-section h2 {
+            text-align: center;
+            color: #ff4d79;
+            margin-bottom: 30px;
+            font-size: 2.2rem;
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .messages-section h2::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 10%;
+            width: 80%;
+            height: 3px;
+            background: linear-gradient(to right, transparent, #ff4d79, transparent);
+        }
+
+        .message {
+            margin-bottom: 30px;
+            padding: 20px;
+            background-color: #fff5f7;
+            border-radius: 15px;
+            border-left: 5px solid #ff4d79;
+            position: relative;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .message:hover {
+            transform: translateX(5px);
+        }
+
+        .message p {
+            line-height: 1.7;
+            color: #555;
+            font-size: 1.1rem;
+        }
+
+        .message::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 20px;
+            width: 0;
+            height: 0;
+            border-left: 10px solid transparent;
+            border-right: 10px solid transparent;
+            border-top: 10px solid #fff5f7;
+        }
+
+        /* Spotify Section */
+        .spotify-section {
+            background: linear-gradient(135deg, #1db954, #1ed760);
+            padding: 40px;
+            border-radius: 20px;
+            margin: 40px 0;
+            text-align: center;
+            color: white;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .spotify-section::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .spotify-section h2 {
+            margin-bottom: 20px;
+            font-size: 2.2rem;
+            position: relative;
+        }
+
+        .spotify-player {
+            width: 100%;
+            height: 380px;
+            border-radius: 12px;
+            border: none;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            position: relative;
+        }
+
+        /* Wishes Section */
+        .wishes-section {
+            background-color: white;
+            padding: 40px;
+            border-radius: 20px;
+            margin: 40px 0;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            position: relative;
+        }
+
+        .wishes-section h2 {
+            color: #ff4d79;
+            margin-bottom: 30px;
+            font-size: 2.2rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .wishes-section h2::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 10%;
+            width: 80%;
+            height: 3px;
+            background: linear-gradient(to right, transparent, #ff4d79, transparent);
+        }
+
+        .wishes {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .wish {
+            background: linear-gradient(135deg, #fff5f7, #ffeef1);
+            padding: 25px;
+            border-radius: 15px;
+            width: 280px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-top: 5px solid #ff4d79;
+        }
+
+        .wish:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+        }
+
+        .wish h3 {
+            color: #ff4d79;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        .wish p {
+            line-height: 1.6;
+            color: #666;
+        }
+
+        /* Game Section */
+        .game-section {
+            background-color: white;
+            padding: 40px;
+            border-radius: 20px;
+            margin: 40px 0;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            position: relative;
+        }
+
+        .game-section h2 {
+            color: #ff4d79;
+            margin-bottom: 20px;
+            font-size: 2.2rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .game-section h2::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 10%;
+            width: 80%;
+            height: 3px;
+            background: linear-gradient(to right, transparent, #ff4d79, transparent);
+        }
+
+        .game-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .memory-game {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .memory-card {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, #ffb6c1, #ff4d79);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+            color: white;
+        }
+
+        .memory-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        .memory-card.flipped {
+            background: linear-gradient(135deg, #ff4d79, #d94f70);
+            transform: rotateY(180deg);
+        }
+
+        .balloon {
+            width: 60px;
+            height: 80px;
+            background-color: #ff4d79;
+            border-radius: 50%;
+            position: relative;
+            margin: 10px;
+            cursor: pointer;
+            animation: float 3s infinite ease-in-out;
+            box-shadow: inset -5px -5px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .balloon::after {
+            content: "";
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 20px;
+            background-color: #ffb6c1;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+
+        .balloons-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 20px 0;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: linear-gradient(135deg, #ffd1dc, #ffb6c1);
+            border-radius: 20px;
+            margin-top: 40px;
+            color: #d94f70;
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.2' fill-rule='evenodd'%3E%3Cpath d='M0 40L40 0H20L0 20M40 40V20L20 40'/%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .hearts {
+            font-size: 2rem;
+            margin: 15px 0;
+            position: relative;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .birthday-girl {
+                font-size: 1.6rem;
+            }
+            
+            .memory-game {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .memory-card {
+                width: 80px;
+                height: 80px;
+            }
+            
+            .wishes {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .wish {
+                width: 100%;
+                max-width: 350px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="ribbon">Bestie</div>
+            <h1>Happy Birthday!</h1>
+            <div class="birthday-girl">Sandya Azzahra</div>
+            <div class="birthday-icon">🎀🎂🎁</div>
+            <p>From your bestie who misses you every day</p>
+        </header>
+
+        <section class="messages-section">
+            <h2>Sweet Messages for My Bestie</h2>
+            <div class="message">
+                <p>Happy birthday to my dearest bestie, Sandya! I can't believe how time flies. It feels like just yesterday we were competing in that speech contest and now we're all grown up. I cherish every single memory we've made together, from our silly laughs to our deep conversations. You've been such an important part of my life, and I'm so grateful for our friendship.</p>
+            </div>
+            <div class="message">
+                <p>Even though we're in different cities now, you're always in my thoughts. I miss our random coffee dates, our late-night talks, and just being able to see you whenever I wanted. But distance can never break our bond. You're stuck with me forever! I promise to always keep in touch and be there for you no matter what.</p>
+            </div>
+            <div class="message">
+                <p>On your special day, I wish you all the happiness in the world. May all your dreams come true, and may this year bring you incredible opportunities and beautiful moments. I hope we both find our perfect partners soon so we can double date and create even more amazing memories together. Don't forget to invite me to your wedding - I'll be the first one there!</p>
+            </div>
+            <div class="message">
+                <p>I'm so proud of the person you've become and everything you've accomplished. You're strong, talented, and beautiful inside and out. Never forget how amazing you are. I can't wait to celebrate your graduation and hopefully visit you in Yogya! No matter where life takes us, I'll always be your biggest cheerleader.</p>
+            </div>
+        </section>
+
+        <section class="spotify-section">
+            <h2>Our Special Playlist</h2>
+            <iframe src="https://open.spotify.com/embed/playlist/6Cd673S1qlyfFI4gat81hJ" 
+                    class="spotify-player" 
+                    allowtransparency="true" 
+                    allow="encrypted-media">
+            </iframe>
+        </section>
+
+        <section class="wishes-section">
+            <h2>Birthday Wishes</h2>
+            <div class="wishes">
+                <div class="wish">
+                    <h3>Always Together</h3>
+                    <p>Even though we're in different cities now, I hope we can meet again soon! Our friendship means the world to me, and I cherish every moment we've spent together.</p>
+                </div>
+                <div class="wish">
+                    <h3>Find The Right One</h3>
+                    <p>I hope we both find the perfect partners who are the best for us! Someone who understands us, supports our dreams, and makes us laugh every day.</p>
+                </div>
+                <div class="wish">
+                    <h3>Double Date Dreams</h3>
+                    <p>Can't wait for our future double dates together! Imagine us going on adventures with our partners, creating beautiful memories that we'll cherish forever.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="game-section">
+            <h2>Fun Games for Your Birthday!</h2>
+            <div class="game-container">
+                <div class="balloons-container">
+                    <div class="balloon" style="background-color:#ff4d79;animation-delay:0s;"></div>
+                    <div class="balloon" style="background-color:#ffb6c1;animation-delay:0.5s;"></div>
+                    <div class="balloon" style="background-color:#ff4d79;animation-delay:1s;"></div>
+                    <div class="balloon" style="background-color:#ffb6c1;animation-delay:1.5s;"></div>
+                    <div class="balloon" style="background-color:#ff4d79;animation-delay:2s;"></div>
+                </div>
+                <p>Click on the balloons to pop them!</p>
+                
+                <h3>Memory Game</h3>
+                <div class="memory-game">
+                    <div class="memory-card">🎂</div>
+                    <div class="memory-card">🎁</div>
+                    <div class="memory-card">🎈</div>
+                    <div class="memory-card">❤️</div>
+                    <div class="memory-card">🎉</div>
+                    <div class="memory-card">✨</div>
+                    <div class="memory-card">🥳</div>
+                    <div class="memory-card">🎀</div>
+                </div>
+                <p>Match the pairs to reveal a special message!</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Made with love for Sandya Azzahra's Birthday</p>
+            <div class="hearts">❤️ ❤️ ❤️</div>
+            <p>From your bestie who will always cherish our friendship</p>
+            <p>No matter where life takes us, you'll always be my best friend</p>
+        </footer>
+    </div>
+
+    <script>
+        // Balloon popping effect
+        document.querySelectorAll('.balloon').forEach(balloon => {
+            balloon.addEventListener('click', function() {
+                this.style.transform = 'scale(0)';
+                this.style.opacity = '0';
+                setTimeout(() => {
+                    this.remove();
+                }, 300);
+                
+                // Create pop effect
+                const pop = document.createElement('div');
+                pop.style.position = 'absolute';
+                pop.style.left = this.getBoundingClientRect().left + 'px';
+                pop.style.top = this.getBoundingClientRect().top + 'px';
+                pop.style.fontSize = '24px';
+                pop.style.color = '#ff4d79';
+                pop.textContent = 'Pop!';
+                pop.style.animation = 'fadeOut 1s forwards';
+                document.body.appendChild(pop);
+                
+                setTimeout(() => {
+                    pop.remove();
+                }, 1000);
+            });
+        });
+
+        // Simple memory game
+        document.querySelectorAll('.memory-card').forEach(card => {
+            card.addEventListener('click', function() {
+                this.classList.toggle('flipped');
+            });
+        });
+
+        // Confetti effect
+        function createConfetti() {
+            const colors = ['#ff4d79', '#ffb6c1', '#ffd1dc', '#ffffff'];
+            const container = document.querySelector('header');
+            
+            for (let i = 0; i < 80; i++) {
+                const confetti = document.createElement('div');
+                confetti.style.position = 'absolute';
+                confetti.style.width = '10px';
+                confetti.style.height = '10px';
+                confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.borderRadius = '50%';
+                confetti.style.left = Math.random() * 100 + '%';
+                confetti.style.top = '-10px';
+                confetti.style.animation = `fall ${Math.random() * 3 + 2}s linear forwards`;
+                
+                container.appendChild(confetti);
+                
+                setTimeout(() => {
+                    confetti.remove();
+                }, 5000);
+            }
+        }
+
+        // Create confetti on page load
+        window.addEventListener('load', createConfetti);
+        
+        // Add CSS for fadeOut animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes fall {
+                to {
+                    transform: translateY(100vh) rotate(${Math.random() * 360}deg);
+                    opacity: 0;
+                }
+            }
+            @keyframes fadeOut {
+                to {
+                    opacity: 0;
+                    transform: translateY(-30px);
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
